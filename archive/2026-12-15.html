@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="report-date" content="2026-12-15">
+  <title>《亚马逊及海外市场情报增量日报｜2026-12-15》</title>
+  <style>
+    :root { --ink:#172033; --muted:#667085; --line:#dce2ea; --blue:#155eef; --soft:#f7f9fc; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:#eef2f7; font:15px/1.72 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif; }
+    main { width:min(1180px,calc(100% - 28px)); margin:28px auto; padding:48px 52px; background:#fff; border:1px solid var(--line); border-radius:16px; box-shadow:0 12px 35px rgba(16,24,40,.07); }
+    .report-title { margin:0 0 8px; font-size:32px; line-height:1.3; letter-spacing:-.02em; }
+    h2 { margin:38px 0 14px; padding-left:12px; border-left:4px solid var(--blue); font-size:22px; }
+    h3 { margin:28px 0 10px; font-size:18px; }
+    h4 { margin:22px 0 8px; }
+    p { margin:10px 0; }
+    ul { margin:8px 0 16px; padding-left:24px; }
+    li { margin:6px 0; }
+    a { color:#175cd3; text-decoration:none; word-break:break-word; }
+    a:hover { text-decoration:underline; }
+    code { padding:2px 6px; border-radius:5px; background:#eef2f6; }
+    .table-wrap { margin:14px 0 24px; overflow-x:auto; border:1px solid var(--line); border-radius:10px; }
+    table { width:100%; border-collapse:collapse; min-width:760px; }
+    th { background:var(--soft); text-align:left; font-weight:650; }
+    th,td { padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+    tr:last-child td { border-bottom:0; }
+    footer { margin-top:42px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+    @media (max-width:720px) { main { width:100%; margin:0; padding:28px 18px; border:0; border-radius:0; } .report-title { font-size:25px; } }
+  </style>
+</head>
+<body>
+  <main>
+<h1 class="report-title">《亚马逊及海外市场情报增量日报｜2026-12-15》</h1>
+<h2>今日判断</h2>
+<p>今日发现一项影响多站点 Listing 接口的变化：行业来源报告 Amazon 对部分产品类型的必填属性和枚举值调整已于 2026-12-14 生效。最高优先级是 P1：2026-12-17 前确认 ERP 或服务商是否使用受影响的 Listings Items API 或 JSON feed，并检查最近提交失败记录；具体受影响产品类型仍需后台核实。重点站点为 US、UK、DE、FR、IT、ES，已有 US FBM 预付退货标签准备的临近生效日期为 2026-12-18。该信息尚未独立核实 Amazon 原始公告，不能推断所有现有 Listing 将被下架，也无需据此统一修改文案或调价。</p>
+<h2>优先级快览</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>优先级</th>
+<th>事项</th>
+<th>影响站点</th>
+<th>影响模块</th>
+<th>截止/生效日期</th>
+<th>今天是否需要动作</th>
+</tr></thead><tbody>
+<tr>
+<td>P1</td>
+<td>受影响接口的属性和枚举值变化</td>
+<td>多站点</td>
+<td>Listing、ERP、数据质量</td>
+<td>据行业报道 2026-12-14 生效；2026-12-17 前核查</td>
+<td>是，条件性核查</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>FBM 预付退货标签准备</td>
+<td>US</td>
+<td>客服、退货</td>
+<td>2026-12-18</td>
+<td>是，按既定方案复核</td>
+</tr>
+</tbody></table></div>
+<h2>今日新情报</h2>
+<h3>Listing 接口属性与枚举值调整</h3>
+<ul>
+<li>【影响等级】P1</li>
+<li>【站点】US/UK/DE/FR/IT/ES，具体产品类型待确认</li>
+<li>【发布日期】2026-12-10（行业报道；其引用的 Amazon 公告日期为 2026-12-09）</li>
+<li>【生效日期】2026-12-14（据行业报道）</li>
+<li>【信息状态】行业消息；Amazon 原始公告本轮未能独立访问核实</li>
+<li>【来源】<a href="https://www.sellersoar.com/swoop/wire/2026-12-10/sp-api-december-listing-attributes/" target="_blank" rel="noopener noreferrer">SellerSoar 行业报道</a>；<a href="https://www.fortuna-online.org/en/blog/amazon-december-attributes" target="_blank" rel="noopener noreferrer">另一行业报道及原始公告链接</a></li>
+</ul>
+<p><strong>发生了什么：</strong> 两家行业来源称，Amazon 从 2026-12-14 调整多个产品类型的属性使用要求及枚举值，涉及通过 Listings Items API v2021-08-01 或 JSON_LISTINGS_FEED 创建或编辑带 offer 的商品；新增必填属性需提供值。报道指出 product-only listing、XSD 和 XML feed 不在该公告范围，受影响站点和产品类型须按官方元数据核实。</p>
+<p><strong>我们怎么看：</strong> 若自有 ERP 或服务商使用相关接口，字段映射缺失可能造成新建或编辑提交失败，影响上新及库存可售；不能据此认定现有 ASIN 自动下架。相册、补充页、文件夹及拼图配件的实际 product type 和所需字段尚未验证，不应凭猜测补值。</p>
+<p><strong>建议动作：</strong> 负责人：Listing 数据负责人 + ERP 服务商；2026-12-17 前导出六站近 7 天提交记录，按 marketplace、ASIN、SKU、product type、接口/版本、提交时间、错误码、缺失属性和枚举值筛查失败或被拒记录；向服务商索取官方受影响产品类型与 schema 差异。先对每站 1 个低风险 ASIN 验证，按供应商规格和包装资料补齐真实值，保留提交响应和旧映射；验收为所有失败记录有责任人、原因及复测结果。2026-12-18 复查；无接口使用或无受影响类型则记录不适用，不修改 Listing、广告和价格。</p>
+<h2>已有事件的重要更新</h2>
+<p>本轮未发现已收录事项有可验证的实质变化。</p>
+<h2>今日运营待办</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>优先级</th>
+<th>待办</th>
+<th>站点</th>
+<th>负责人</th>
+<th>截止日期</th>
+<th>验收标准</th>
+<th>复查日期</th>
+</tr></thead><tbody>
+<tr>
+<td>P1</td>
+<td>按接口、站点、产品类型和错误码核查近 7 天 Listing 提交日志</td>
+<td>多站点</td>
+<td>Listing 数据负责人、ERP 服务商</td>
+<td>2026-12-17</td>
+<td>失败记录全部有原因、责任人及复测结果，或记录不适用</td>
+<td>2026-12-18</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>逐 SKU 核对 US FBM 退货标签路径和责任人</td>
+<td>US</td>
+<td>US 运营、客服</td>
+<td>2026-12-18</td>
+<td>适用 SKU 均有预付标签或退款处理路径及时间戳</td>
+<td>2026-12-18</td>
+</tr>
+</tbody></table></div>
+<h2>持续关注</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>事项</th>
+<th>当前状态</th>
+<th>下次复查日期</th>
+<th>触发升级条件</th>
+</tr></thead><tbody>
+<tr>
+<td>Listing 接口属性调整</td>
+<td>行业报道，Amazon 原始公告及产品类型待核验</td>
+<td>2026-12-18</td>
+<td>官方 schema 确认影响自有 product type 或出现提交失败</td>
+</tr>
+<tr>
+<td>US FBM 预付退货标签</td>
+<td>2026-12-18 生效</td>
+<td>2026-12-18</td>
+<td>任一适用 SKU 无可执行退货路径</td>
+</tr>
+<tr>
+<td>2027 US FBA 费用</td>
+<td>2027-01-15 起分阶段调整</td>
+<td>2026-12-16</td>
+<td>ASIN 级单位贡献毛利低于目标</td>
+</tr>
+</tbody></table></div>
+<h2>情报边界与可信度</h2>
+<ul>
+<li>检索区间：2026-12-14 09:06:21 至 2026-12-15 08:57:27（Asia/Shanghai），并补查长期索引。新发现的接口变更在本窗口到达报道中的生效日；原公告早于窗口，属于首次发现且已发生的实质运营变化。</li>
+<li>本轮直接核阅来源 7 个：Amazon 官方 2 个、政府 1 个、行业来源 4 个；入选事件 1 个，既有事件更新 0 个。待确认事项 1 项：Amazon 原始开发者公告、受影响产品类型与本账号接口适用性。</li>
+<li>排除已收录的图片预检、Coupon、US FBA 费用与退货标签重复信息；面向 AU/JP/IN 的 IVA、仅适用于图书作者的广告指标及与当前产品线无直接关联的安全通报；未证实的供应链文件论坛传言继续观察。</li>
+</ul>
+    <footer>亚马逊及海外市场情报 · 报告日期 2026-12-15</footer>
+  </main>
+</body>
+</html>
+
